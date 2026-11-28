@@ -14,7 +14,7 @@ const page = `<!doctype html>
 <style>body{font-family:system-ui;background:#0d0e1a;color:#eee;display:grid;place-items:center;height:100vh;margin:0}
 .c{background:#1a1b2e;padding:32px;border-radius:16px;width:320px}input{width:100%;padding:10px;font-size:18px;margin:8px 0;box-sizing:border-box}
 #r{font-size:28px;color:#8b7cff;margin-top:12px}small{opacity:.6}</style></head>
-<body><div class="c"><h2>Calcul facture</h2><label>Montant HT (DT)</label>
+<body><div class="c"><h2>Calcul facture — v2 🚀</h2><label>Montant HT (DT)</label>
 <input id="ht" type="number" value="1000"><div id="r"></div>
 <small>Version construite le ${new Date().toLocaleString('fr-FR')}</small></div>
 <script>${code}
